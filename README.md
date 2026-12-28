@@ -1,4 +1,4 @@
-# Week 1 Assessment – Git and Python Analysis
+# Week 1 Assessment – Employee Data Analysis using Git and Python
 
 ## Project Structure
 
@@ -39,3 +39,5 @@
 - Pandas
 - Jupyter Notebook
 - Git and GitHub
+
+Task 4 is completed.

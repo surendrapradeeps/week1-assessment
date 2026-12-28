@@ -39,3 +39,5 @@
 - Pandas
 - Jupyter Notebook
 - Git and GitHub
+
+Task 4 is completed.

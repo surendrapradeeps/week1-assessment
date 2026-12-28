@@ -1,0 +1,5 @@
+1. Total employees: 8
+2. Average salary: 58500
+3. Highest salary: 90000
+4. Lowest salary: 30000
+5. Chennai has 4 employees.

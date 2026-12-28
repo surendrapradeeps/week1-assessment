@@ -1,4 +1,4 @@
-# Week 1 Assessment – Employee Analysis
+# Week 1 Assessment – Git and Python Analysis
 
 ## Project Structure
 

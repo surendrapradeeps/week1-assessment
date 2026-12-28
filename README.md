@@ -1,4 +1,4 @@
-# Week 1 Assessment – Employee Data Analysis
+# Week 1 Assessment – Employee Data Analysis using Git and Python
 
 ## Project Structure
 
